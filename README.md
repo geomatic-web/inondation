@@ -79,11 +79,8 @@ Le journal d'exécution indique toujours pourquoi un facteur est écarté :
 
 ## Tutoriel vidéo
 
-Tutoriel complet (moins de 15 minutes) sur la chaîne YouTube **CEFOGIA** : [lien à ajouter].
-
+Tutoriel complet (moins de 15 minutes) sur la chaîne YouTube **CEFOGIA**.
 ## Licence
-
-À compléter (par exemple MIT pour le code, CC BY 4.0 pour la documentation).
 
 ## Auteur
 
